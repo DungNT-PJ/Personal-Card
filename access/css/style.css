@@ -1,0 +1,317 @@
+body {
+    background-color: rgb(246 247 248);
+}
+
+/* header */
+.header {
+    width: 100%;
+    height: 64px;
+    border-bottom: 1px solid rgb(226 232 240);
+}
+
+.header__content--container {
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 24px;
+}
+
+.header__logo {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header__logo img {
+    width: 52px;
+    height: 53px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.header__logo p {
+    color: rgb(15 23 42);
+    font-size: 2rem;
+    line-height: 2.8rem;
+    font-weight: 700;
+}
+
+.header__btn--container {
+    display: flex;
+    gap: 1.6rem;
+    align-items: center;
+}
+
+.header__btn--container .header__btn {
+    height: 4.2rem;
+    font-weight: 600;
+    font-size: 1.6rem;
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+    align-items: center;
+    padding: 0.8rem 1.6rem;
+    border-radius: 0.8rem;
+    cursor: pointer;
+}
+
+.header__btn--reset {
+    border: 1px solid rgb(226 232 240);
+    color: rgb(71 85 105);
+    background-color: transparent;
+}
+
+.header__btn--reset:hover {
+    background-color: rgb(248 250 252);
+}
+
+.header__btn--create {
+    border: none;
+    color: #fff;
+    background-color: rgb(43 140 238);
+}
+
+.header__btn--create:hover {
+    background-color: rgba(43, 140, 238, 0.9);
+}
+
+/* body */
+.body {
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    padding: 3.2rem 2.4rem;
+    gap: 3.2rem;
+}
+
+.body__input--container {
+    width: 474px;
+}
+
+.body__input--header h2 {
+    color: rgb(15 23 42);
+    line-height: 1.25;
+    font-weight: 900;
+    font-size: 3rem;
+}
+
+.body__input--header span {
+    display: block;
+    color: rgb(100 116 139);
+    font-size: 1.6rem;
+    margin-top: 0.8rem;
+}
+
+.body__input--list {
+    padding: 2.4rem;
+    margin-top: 3.2rem;
+    border: 1px solid rgb(226 232 240);
+    border-radius: 1.2rem;
+    background-color: #fff;
+}
+
+.body__input--list :first-child {
+    margin-top: 0;
+}
+
+.body__input--item {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2.4rem;
+}
+
+.body__input--item>label {
+    color: rgb(51 65 85);
+    font-weight: 600;
+    font-size: 1.4rem;
+    line-height: 2rem;
+}
+
+.body__input--item>input {
+    margin-top: 0.8rem;
+    padding: 1.2rem 1.6rem;
+    border-radius: 0.8rem;
+    border: 1px solid rgb(226 232 240);
+    font-size: 1.4rem;
+    background-color: rgb(248 250 252);
+}
+
+
+.body__input--item>input:focus {
+    outline: 2px solid rgb(43 140 238);
+}
+
+.body__input--item>input.invalid {
+    outline: 2px solid rgb(239 68 68);
+}
+
+.body__input--item .errormessage {
+    color: rgb(239 68 68);
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.6rem;
+    margin-top: 0.8rem;
+}
+
+.gender__list {
+    display: flex;
+    gap: 1rem;
+}
+
+.gender__list label {
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.avatar__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.avatar__list .avatar {
+    width: 52px;
+    height: 52px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid rgb(165, 165, 165);
+    cursor: pointer;
+}
+
+.avatar__list .avatar.avatar__item--chosen {
+    border: 2px solid rgb(43 140 238);
+}
+
+.body__card--container {
+    width: 774px;
+}
+
+.body__card--container--header {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+    padding: 0 1.6rem;
+    margin-bottom: 1.6rem;
+}
+
+.body__card--container--header div {
+    width: 0.8rem;
+    height: 0.8rem;
+    background-color: rgb(34 197 94);
+    border-radius: 50%;
+
+}
+
+.body__card--container--header span {
+    font-size: 1.2rem;
+    color: rgb(100 116 139);
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 1.6rem;
+}
+
+.body__card--preview {
+    display: flex;
+    padding: 0.4rem;
+    background-color: rgb(255 255 255);
+    box-shadow: 0px 0px 2rem rgb(180, 180, 180);
+    border: 1px solid rgb(241 245 249);
+    border-radius: 1.6rem;
+}
+
+.body__card--preview .body__card__left--container {
+    display: flex;
+    flex-direction: column;
+    padding: 3.2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.body__card__left--container .card__avatar {
+    width: 12rem;
+    height: 12rem;
+    border: 1px solid rgb(255 255 255);
+    box-shadow: 0 0 10px rgb(201, 201, 201);
+    border-radius: 1.6rem;
+    object-fit: cover;
+    margin-bottom: 1.6rem;
+}
+
+.body__card__left--container .card__fullname {
+    font-size: 2rem;
+    font-weight: 600;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.5;
+    color: rgb(43 140 238);
+}
+
+.body__card__left--container .card__fullname::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: rgb(7, 87, 167);
+}
+
+.body__card__left--container .card__occupation {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: rgb(154, 165, 180);
+    letter-spacing: 0.12rem;
+}
+
+.body__card--container .body__card__right--container {
+    display: flex;
+    flex-direction: column;
+    padding: 3.2rem;
+    justify-content: center;
+    align-items: start;
+    gap: 0.8rem;
+}
+
+.body__card__right--container li {
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.body__card__right--container li .icon {
+    width: 3.4rem;
+    height: 3.4rem;
+    background-color: rgb(214, 216, 219);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.body__card__right--container li i {
+    color: rgb(103, 165, 228);
+    font-size: 1.8rem;
+}
+
+.body__card__right--container li span {
+    font-size: 2rem;
+    color: rgb(71 85 105);
+}
+
+.body__card__right--container li span.blank {
+    color: rgb(148 163 184);
+    font-style: italic;
+}
+
+/* footer */
+.footer {
+    padding: 3.2rem 0;
+    margin-top: 4.8rem;
+    border-top: 1px solid rgb(226 232 240);
+    text-align: center;
+    font-size: 1.4rem;
+    color: #647488;
+}

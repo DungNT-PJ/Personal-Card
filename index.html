@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./access/img/my_logo.jpeg">
+    <title>Personal Card</title>
+    <link rel="stylesheet" href="./access/icon/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="./access/css/reset.css">
+    <link rel="stylesheet" href="./access/css/style.css">
+</head>
+
+<body>
+    <!-- header -->
+    <header class="header">
+        <div class="header__content--container">
+            <div class="header__logo">
+                <img src="./access/img/my_logo.jpeg" alt="logo">
+                <p>PERSONAL CARD GENERATOR</p>
+            </div>
+            <div class="header__btn--container">
+                <button class="header__btn header__btn--reset" onclick="reset()">
+                    <i class="fa-solid fa-arrow-rotate-right"></i> Reset
+                </button>
+                <button class="header__btn header__btn--create" onclick="submit()">
+                    <i class="fa-solid fa-id-card"></i> Create Card
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- body -->
+    <div class="body">
+        <!-- input container -->
+        <section class="body__input--container">
+            <!-- input header -->
+            <div class="body__input--header">
+                <h2>Personal Infomation</h2>
+                <span>Fill out the information below to customize your personal card.</span>
+            </div>
+            <!-- input list -->
+            <ul class="body__input--list">
+                <!-- fullname -->
+                <li class="body__input--item">
+                    <label for="fullname">Fullname</label>
+                    <input type="text" id="fullname" placeholder="Enter your name..."
+                        oninput="validateData('fullname', this)">
+                    <span class="errormessage"></span>
+                </li>
+                <!-- birthday -->
+                <li class="body__input--item">
+                    <label for="birthday">Birthday</label>
+                    <input type="date" id="birthday" onclick="this.focus()" oninput="validateData('birthday', this)">
+                    <span class="errormessage"></span>
+                </li>
+                <!-- gender -->
+                <li class="body__input--item">
+                    <label>Gender</label>
+                    <div class="gender__list">
+                        <div>
+                            <input type="radio" value="male" name="gender" class="gender" id="gender--male"
+                                oninput="validateData('gender', this)">
+                            <label for="gender--male">Male</label>
+                        </div>
+                        <div>
+                            <input type="radio" value="female" name="gender" class="gender" id="gender--female"
+                                oninput="validateData('gender', this)">
+                            <label for="gender--female">Female</label>
+                        </div>
+                        <div>
+                            <input type="radio" value="other" name="gender" class="gender" id="gender--other"
+                                oninput="validateData('gender', this)">
+                            <label for="gender--other">Other</label>
+                        </div>
+                    </div>
+                    <span class="errormessage"></span>
+                </li>
+                <!-- email -->
+                <li class="body__input--item">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" placeholder="Enter your email..."
+                        oninput="validateData('email', this)">
+                    <span class="errormessage"></span>
+                </li>
+                <!-- phone number -->
+                <li class="body__input--item">
+                    <label for="phonenumber">Phone number</label>
+                    <input type="tel" id="phonenumber" placeholder="Enter your phone number..."
+                        oninput="validateData('phonenumber', this)">
+                    <span class="errormessage"></span>
+                </li>
+                <!-- occupation -->
+                <li class="body__input--item">
+                    <label for="occupation">Occupation</label>
+                    <input type="text" id="occupation" placeholder="Enter your occupation..."
+                        oninput="validateData('occupation', this)">
+                    <span class="errormessage"></span>
+                </li>
+                <!-- hobbies -->
+                <li class="body__input--item">
+                    <label for="hobbies">Hobbies</label>
+                    <input type="text" id="hobbies" placeholder="Enter your hobbies...">
+                </li>
+                <!-- avatar -->
+                <li class="body__input--item">
+                    <label for="avatar">Avatar</label>
+                    <div class="avatar__list">
+                        <img src="./access/img/avatar_list/avatar_default.jpg" alt="avatar default"
+                            class="avatar avatar__item--chosen">
+                        <img src="./access/img/avatar_list/avatar_1.jpg" alt="avatar 1" class="avatar">
+                        <img src="./access/img/avatar_list/avatar_2.jpg" alt="avatar 2" class="avatar">
+                        <img src="./access/img/avatar_list/avatar_3.jpg" alt="avatar 3" class="avatar">
+                        <img src="./access/img/avatar_list/avatar_4.jpg" alt="avatar 4" class="avatar">
+                        <img src="./access/img/avatar_list/avatar_5.jpg" alt="avatar 5" class="avatar">
+                    </div>
+                </li>
+            </ul>
+
+        </section>
+        <!-- card preview -->
+        <section class="body__card--container">
+            <!-- preview text -->
+            <div class="body__card--container--header">
+                <div></div>
+                <span>PERSONAL CARD PREVIEW</span>
+            </div>
+            <!-- card preview-->
+            <div class="body__card--preview">
+                <div class="body__card__left--container">
+                    <img src="./access/img/avatar_list/avatar_default.jpg" alt="avatar" class="card__avatar">
+                    <h3 class="card__fullname">Your fullname</h3>
+                    <p class="card__occupation">Your occupation</p>
+                </div>
+                <ul class="body__card__right--container">
+                    <!-- email -->
+                    <li>
+                        <div class="icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <span class="card__email">Your email</span>
+                    </li>
+                    <!-- phone number -->
+                    <li>
+                        <div class="icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <span class="card__phonenumber">Your phone number</span>
+                    </li>
+                    <!-- birthday -->
+                    <li>
+                        <div class="icon">
+                            <i class="fas fa-birthday-cake"></i>
+                        </div>
+                        <span class="card__birthday">Your birthday</span>
+                    </li>
+                    <!-- gender -->
+                    <li>
+                        <div class="icon">
+                            <i class="fas fa-venus-mars"></i>
+                        </div>
+                        <span class="card__gender">Your gender</span>
+                    </li>
+                    <!-- hobbies -->
+                    <li>
+                        <div class="icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <span class="card__hobbies blank">No hobbies provided</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    <!-- footer -->
+    <footer class="footer">
+        <span>© 2023 Personal Card Generator. All rights reserved.</span>
+    </footer>
+</body>
+
+<script src="./access/js/index.js"></script>
+
+</html>

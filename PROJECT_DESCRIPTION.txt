@@ -1,0 +1,14 @@
+# Project: Personal Card
+
+## Features
+- Input: Name, Birthday, Email, Hobbies
+- Validation:
+  1. Age must be between 13 and 100
+  2. Email must be in valid format
+  3. Name cannot be blank
+  4. Show error message when validation fails
+  5. If hobbies are not provided → display “No hobbies provided”
+- Output: Display user info on a styled card
+
+## Additional Feature
+- Automatically calculate age from birthday
